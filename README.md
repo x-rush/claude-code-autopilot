@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **本仓库已归档（2026-12，superseded）。**
+> 无人值守执行/闸门体系请使用 **[feature-pipeline](https://github.com/x-rush/feature-pipeline)**（2026-11 更新，带 CI 与可核验闸门；含 `coding-skill-arbiter` + `feature-pipeline` 两件技能）。
+> 本仓库仅作为 Claude Code 插件（commands/agents）历史实现保留，不再维护。
+
 # Claude Code AutoPilot Plugin v1.1.0
 
 > **极简4命令设计24小时无人值守执行系统** - 基于官方最佳实践架构，智能自动化执行
