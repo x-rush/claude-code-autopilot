@@ -1,3 +1,9 @@
+# Changelog
+
+## 2026-12 — Archived (superseded)
+
+- 归档说明置顶 README：能力由 [feature-pipeline](https://github.com/x-rush/feature-pipeline) 承接（闸门/技能编排/CI 校验）；本仓库转为只读历史实现。
+
 # 更新日志
 
 本文档记录Claude Code AutoPilot Plugin的所有重要变更。
